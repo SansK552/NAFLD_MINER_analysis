@@ -1,0 +1,18 @@
+# Mac
+.DS_Store
+
+# Large/unnecessary files
+*.pkl
+*.lock
+dask-worker-space/
+
+# TF network folder (too large)
+miner/NAFLD_state_clustering_results/2/tf-epi_network/
+
+# GBM and src folders (not NAFLD)
+miner/GBM_network_results/
+miner/GBM_pyscenic_results/
+miner/GBM_state_clustering_results/
+miner/GB_cancer_files/
+miner/src/
+miner/data/
